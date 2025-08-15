@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة القائد | Alpha</title>
+    <!-- الخطوط والأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/leader.css">
+</head>
+<body class="leader-page">
+    <!-- الخلفية ثلاثية الأبعاد -->
+    <div id="threejs-bg"></div>
+    
+    <!-- الهيكل الرئيسي -->
+    <div class="app-container">
+        <!-- الشريط الجانبي -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-text">Alpha</span>
+                <span class="subtitle">نظام إدارة الامتياز</span>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> الجداول</a></li>
+                    <li><a href="#"><i class="fas fa-chart-bar"></i> التقارير</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> الفريق</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-profile">
+                <img src="assets/images/avatar.png" alt="صورة المستخدم" class="profile-img">
+                <div class="profile-info">
+                    <span class="user-name">أحمد محمد</span>
+                    <span class="user-role">قائد الفريق</span>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1>جداول الفريق</h1>
+                <div class="actions">
+                    <button class="btn btn-primary" id="sendToDoctor">
+                        <i class="fas fa-paper-plane"></i> إرسال للدكتور
+                    </button>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- بطاقات الإحصائيات -->
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon bg-blue">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>عدد الطلاب</h3>
+                            <p class="stat-value">12</p>
+                            <p class="stat-desc">+2 عن الشهر الماضي</p>
+                        </div>
+                    </div>
+                    
+                    <!-- بطاقات إضافية بنفس النمط -->
+                </div>
+                
+                <!-- جدول الطلاب -->
+                <div class="students-table-container">
+                    <table class="students-table">
+                        <thead>
+                            <tr>
+                                <th>اسم الطالب</th>
+                                <th>الأيام المختارة</th>
+                                <th>الصباحي</th>
+                                <th>المسائي</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- بيانات الطلاب ستضاف عبر JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- المكتبات الأساسية -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.11.4/dist/gsap.min.js"></script>
+    
+    <!-- ملفات JS الخاصة بالتطبيق -->
+    <script src="assets/js/three-dashboard.js"></script>
+    <script src="assets/js/leader.js"></script>
+</body>
+</html>

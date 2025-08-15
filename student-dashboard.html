@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الطالب | Alpha</title>
+    <link rel="stylesheet" href="assets/css/student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="student-dashboard">
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+        <div class="logo-container">
+            <div class="logo-3d">Alpha</div>
+            <span class="hospital-name">نظام إدارة الامتياز</span>
+        </div>
+        
+        <nav class="side-nav">
+            <ul>
+                <li class="active" data-tooltip="لوحة التحكم">
+                    <a href="#">
+                        <i class="fas fa-home"></i>
+                        <span>الرئيسية</span>
+                    </a>
+                </li>
+                <li data-tooltip="جدول التدريب">
+                    <a href="#">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>جدولي</span>
+                    </a>
+                </li>
+                <li data-tooltip="المهام اليومية">
+                    <a href="#">
+                        <i class="fas fa-tasks"></i>
+                        <span>المهام</span>
+                    </a>
+                </li>
+                <li data-tooltip="التقارير الطبية">
+                    <a href="#">
+                        <i class="fas fa-file-medical"></i>
+                        <span>التقارير</span>
+                    </a>
+                </li>
+                <li data-tooltip="الملف الشخصي">
+                    <a href="#">
+                        <i class="fas fa-user"></i>
+                        <span>ملفي</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="user-profile">
+            <div class="avatar-container">
+                <img src="assets/images/student-avatar.jpg" alt="صورة الطالب" class="avatar">
+                <div class="status-indicator online"></div>
+            </div>
+            <div class="user-info">
+                <span class="user-name">محمد أحمد</span>
+                <span class="user-role">طالب امتياز</span>
+            </div>
+        </div>
+    </aside>
+    
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <!-- حالة الموعد النهائي -->
+        <div class="deadline-status" id="deadlineStatus">
+            <i class="fas fa-unlock"></i>
+            <span>متاح التعديل (متبقي X يوم حتى الموعد النهائي)</span>
+        </div>
+        
+        <!-- تقويم اختيار الأيام -->
+        <section class="calendar-section">
+            <div class="calendar-controls">
+                <button class="nav-btn prev-month">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <h2 class="month-display">يناير 2024</h2>
+                <button class="nav-btn next-month">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            
+            <div class="calendar-grid">
+                <div class="weekdays">
+                    <div>الأحد</div>
+                    <div>الاثنين</div>
+                    <div>الثلاثاء</div>
+                    <div>الأربعاء</div>
+                    <div>الخميس</div>
+                    <div>الجمعة</div>
+                    <div>السبت</div>
+                </div>
+                
+                <div class="calendar-days" id="calendarDays">
+                    <!-- سيتم ملؤها بالجافاسكريبت -->
+                </div>
+            </div>
+            
+            <div class="shift-selection">
+                <div class="shift-option">
+                    <input type="radio" name="shift" id="morningShift" value="morning" checked>
+                    <label for="morningShift">
+                        <i class="fas fa-sun"></i>
+                        <span>فترة صباحية (8 ص - 2 م)</span>
+                    </label>
+                </div>
+                
+                <div class="shift-option">
+                    <input type="radio" name="shift" id="eveningShift" value="evening">
+                    <label for="eveningShift">
+                        <i class="fas fa-moon"></i>
+                        <span>فترة مسائية (2 م - 8 م)</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="calendar-actions">
+                <button class="btn-secondary clear-btn">
+                    <i class="fas fa-trash-alt"></i>
+                    مسح الكل
+                </button>
+                <button class="btn-primary submit-btn">
+                    <i class="fas fa-check-circle"></i>
+                    حفظ الجدول
+                </button>
+            </div>
+        </section>
+        
+        <!-- ملخص الأيام المختارة -->
+        <section class="selected-days-section">
+            <div class="section-header">
+                <h2>الأيام المختارة</h2>
+                <div class="days-count">
+                    <span id="selectedCount">0</span> يوم مختار
+                </div>
+            </div>
+            <div class="selected-days-list" id="selectedDaysList">
+                <!-- سيتم ملؤها بالجافاسكريبت -->
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/student.js"></script>
+</body>
+</html>
